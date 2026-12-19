@@ -1,0 +1,9 @@
+# Optional. Builds the single combined image and serves everything from :8000.
+services:
+  ble_sync:
+    build: .
+    ports: ["8000:8000"]
+    volumes:
+      - ble_sync-music:/music
+volumes:
+  ble_sync-music:

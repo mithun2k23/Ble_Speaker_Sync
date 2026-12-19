@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ble_sync — party speaker sync</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>🔊 ble_sync</h1>
+    <p class="sub">Every phone here plays through its own Bluetooth speaker, in sync.</p>
+
+    <div id="unlock-screen" class="card">
+      <p>Tap once to join the party:</p>
+      <button id="joinBtn">Join Party</button>
+    </div>
+
+    <div id="main-screen" class="card hidden">
+      <div id="status" class="status">connecting…</div>
+
+      <div class="section">
+        <h2>Song</h2>
+        <select id="songSelect"></select>
+      </div>
+
+      <div class="section controls">
+        <button id="playBtn">▶ Play (host)</button>
+        <button id="pauseBtn">⏸ Pause (host)</button>
+      </div>
+
+      <div class="section">
+        <div id="syncInfo" class="small"></div>
+        <div id="nowPlaying" class="small"></div>
+      </div>
+
+      <audio id="player" preload="auto"></audio>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

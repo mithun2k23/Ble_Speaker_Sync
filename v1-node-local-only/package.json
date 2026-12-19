@@ -1,0 +1,13 @@
+{
+  "name": "ble_sync",
+  "version": "1.0.0",
+  "description": "Free, self-hosted synced music player for multiple phones + Bluetooth speakers. No ads, no accounts, no premium.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}

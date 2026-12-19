@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+backend/.venv/
+backend/music/*
+!backend/music/.gitkeep
+.env
+_delete_me_test_artifact/
